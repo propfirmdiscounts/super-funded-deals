@@ -1,6 +1,6 @@
 # Super Funded Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Super Funded discount code is CHUN — 30% OFF, which can be applied on the checkout page anytime. The newest is "30% Off 100K And 200K Trading Challenges".
+As of December 2026, the verified Super Funded discount code is CHUN — 30% OFF, which can be applied on the checkout page anytime. The newest is "30% Off 100K And 200K Trading Challenges".
 
 - Code: CHUN
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
