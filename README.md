@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Super Funded discount code is CHUN — 30% OFF, which can be applied on the checkout page anytime. The newest is "30% Off 100K And 200K Trading Challenges".
 
+> Super Funded now sits under the Eightcap Challenges brand for new challenges, a status detail this profile keeps visible alongside company information, contact details and trader reviews. Regular fees by account type and size cover One Phase, Two Phase and Day Trader Forex and CFD challenges, with drawdown and payout terms per plan, so readers can confirm the current route before entering any evaluation. Any deal history sits on the separate Super Funded deals page.
+>
+> — Super Funded, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/superfunded.com)
+
 - Code: CHUN
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
