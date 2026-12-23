@@ -696,7 +696,7 @@ jobs:
           if has_code:
               card_h1 = f"{name} Discount Code: {card_rate} with code {code} ({card_year})"
           else:
-              card_h1 = f"{name} Deals History ({card_year})"
+              card_h1 = f"{name} Discount Code History ({card_year})"
           body = (f"# {card_h1}\n\n"
                   f"{answer}\n\n"
                   + '\n'.join(facts) + "\n\n"
